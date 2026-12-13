@@ -1,0 +1,6 @@
+Put the dataset file in this folder, then delete this note:
+  - acad_build....csv   (raw I-BLEND Academic building file), or
+  - acad_build_hourly_kW.csv   (small file made by make_hourly_csv.py)
+
+Source: I-BLEND, IIIT-Delhi (Figshare, "Energy dataset of IIITD")
+https://springernature.figshare.com/articles/dataset/Energy_dataset_of_IIITD/6007637

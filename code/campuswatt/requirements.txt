@@ -1,0 +1,9 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+# Optional: only needed if you use qiskit_kernel.py
+# qiskit>=1.0
+# qiskit-machine-learning>=0.8

@@ -1,0 +1,11 @@
+# Notebook (run in VS Code: pick the .venv kernel)
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+matplotlib>=3.8
+ipykernel>=6.29
+# Web dashboard (code/campuswatt)
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
